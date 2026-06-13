@@ -37,3 +37,14 @@ function renderTasks(){
 }
 
 addBtn.addEventListener("click", addTask);
+function toggleTask(index){
+    tasks[index].completed =
+    !tasks[index].completed;
+
+    renderTasks();
+}
+
+function deleteTask(index){
+    tasks.splice(index,1);
+    renderTasks();
+}
